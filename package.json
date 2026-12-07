@@ -1,0 +1,15 @@
+{
+  "name": "moto-runner-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HTML5 Canvas 9:16 Moto Runner — модульный движок без зависимостей для встраивания в сайт",
+  "main": "src/engine.js",
+  "exports": {
+    ".": "./src/engine.js",
+    "./profiles": "./src/profiles.js"
+  },
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  }
+}
